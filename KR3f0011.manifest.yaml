@@ -1,0 +1,50 @@
+canonical_identifier: bkk:krp/KR3f0011/v1
+canonical_location: https://kanripo.org/bkk/KR3f0011/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 簡平儀說
+  date: '2015-08-24 23:09:27.352647'
+  source:
+    repository: kanripo
+    path: KR3f0011
+  base_edition: WYG
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: WYG
+  label: 【四庫全書・文淵閣】
+assets:
+  parts:
+  - {seq: 0, filename: KR3f0011_000.yaml, hash: 'sha256:b81b66b4bf0d1c561790b56567b0fd21ac58148c6cb734b33066c777a168a6c8'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3f0011_000.markers.yaml, hash: 'sha256:3c6807fc9dd4374a1c4c9928473018406cc5ee4b2f86010a15a94db3521dcfc0'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3f0011_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 701
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3f0011_WYG_000-4a
+    span:
+    - body
+    - 701
+    - 8681
+  label: 簡平儀説
+  type: section
+  level: 1
+hash: sha256:439efd3d743534035517667d745b2427c568f780cb442b70e747f4ddeaf2adf4
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
