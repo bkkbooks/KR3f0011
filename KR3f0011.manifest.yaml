@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3f0011/v1
 canonical_location: https://kanripo.org/bkk/KR3f0011/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 簡平儀說
   date: '2015-08-24 23:09:27.352647'
@@ -20,9 +20,9 @@ editions:
   label: 【四庫全書・文淵閣】
 assets:
   parts:
-  - {seq: 0, filename: KR3f0011_000.yaml, hash: 'sha256:879c71199bf522f255d72fce7b4b8ed3ad684628f943f357497fae224c115e62'}
+  - {seq: 0, filename: KR3f0011_000.yaml, hash: 'sha256:2b0269d405161e1515f89eec006c9ee7cde864f39645dbc6fc65cc4db508e09b'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3f0011_000.markers.yaml, hash: 'sha256:6fd062c09bc961a51da57620d0d5a8ec87cc14d889ab1831d63744c7789cfb94'}
+  - {seq: 0, role: markers, filename: assets/KR3f0011_000.markers.yaml, hash: 'sha256:be3adc7c84f5a2c74d8ebe408a72326004a044f88ad72d12a5a1709294086986'}
 table_of_contents:
 - ref:
     seq: 0
@@ -44,4 +44,7 @@ table_of_contents:
   label: 簡平儀説
   type: section
   level: 1
-hash: sha256:681637d13b306e306a461bf63b501ad4a3933d40289749652efd413f060eac6b
+hash: sha256:8fccbfadbc166ee08617399a03cceaa2a1d5e13f185e547c57ad5464fead4224
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
